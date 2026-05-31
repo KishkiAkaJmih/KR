@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "tim@sol.ru",
+      "password": "0000",
+      "name": "Тимоха",
+      "surname": "Солярный"
+    }
+  ]
+}
